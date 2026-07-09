@@ -1,32 +1,24 @@
-# MEMS Design: Lever-Amplified Chevron Thermal Actuator & Capacitive Accelerometer
+# MEMS Design: Lever-Amplified Chevron Thermal Actuator 
 
 ## Overview
 
-This project presents the design, analytical modeling, fabrication, and experimental validation of two MEMS devices:
+This project presents the design, analytical modeling, fabrication, and experimental validation of a lever-amplified Chevron Thermal actuator MEMS device.
 
-- **Lever-amplified Chevron Thermal Actuator**
-- **Capacitive MEMS Accelerometer**
-
-The designs were developed in **CleWin** and analyzed using analytical beam mechanics, thermal modeling, and electrostatic theory before fabrication and experimental testing.
+The design is developed in **CleWin** and analyzed mostly using beam mechanics and thermal modeling. The final design was fabricated on a SOI (Silicon-On-Insulator) wafer and was experimented using probes.
 
 ---
 
 ## Objectives
 
-### Thermal Actuator
-- Achieve at least **30 μm output displacement**
+
+- Achieve maximum possible displacement and at least **30 μm output displacement**
 - Operate below **15 V**
 - Maximize displacement using lever amplification
 - Maintain out-of-plane resonance above **1 kHz**
 
-### Accelerometer
-- Design a single-axis capacitive MEMS accelerometer
-- Target resonance frequency around **2 kHz**
-- Maximize sensitivity while preventing pull-in and stiction
 
 ---
 
-# Thermal Actuator
 
 ## Design Methodology
 
@@ -35,8 +27,8 @@ The actuator consists of:
 - Eight chevron thermal beams
 - Shuttle mechanism
 - 12:1 lever amplification
-- Central compliant pivot
-- Folded-beam tethers for support
+- Central pivot beam
+- Folded-beam tethers to increase out-of-plane stiffness
 - Release perforations to enable Vapor-HF etching
 
 When voltage is applied:
@@ -110,90 +102,17 @@ Measured displacement was lower than predicted due to several non-ideal effects:
 
 Several alternative lever and pivot designs were also fabricated and tested to investigate improved stiffness and displacement.
 
----
-
-# Capacitive Accelerometer
-
-## Design Methodology
-
-The accelerometer consists of:
-
-- Large perforated proof mass
-- Four folded flexure springs
-- Differential capacitive comb fingers
-- Mechanical displacement stops
-
-Acceleration causes proof mass displacement, changing the differential capacitance between opposing comb fingers.
-
----
-
-## Analytical Calculations
-
-The design process included:
-
-### Spring Design
-
-Calculated:
-
-- Folded beam dimensions
-- System stiffness
-- Resonant frequency
-
-using Euler-Bernoulli beam theory.
-
-### Proof Mass
-
-Estimated:
-
-- Mass
-- Hole density
-- Release perforation layout
-
-using MATLAB.
-
-### Capacitive Sensor
-
-Derived:
-
-- Static capacitance
-- Small-signal electromechanical model
-- Electrostatic spring softening
-- Pull-in displacement
-- Capacitance sensitivity
-
-Predicted pull-in displacement:
-
-- **1.33 μm**
 
 ---
 
 ## MATLAB Design Automation
 
-MATLAB scripts were used to automatically compute:
-
-- Spring dimensions
-- Proof mass geometry
-- Hole placement
-- Comb finger count
-- Static capacitance
-- Sensitivity
-- Resonance frequency
-- Pull-in voltage
-- Stress analysis
-- Safety margins
+MATLAB script was used to automatically compute important values such as:
+- Stiffness
+- Stress
+- Resonant Frequency
 
 This allowed rapid design iteration before fabrication.
-
----
-
-## Experimental Results
-
-Although fabrication was successful, testing could not be completed because:
-
-- The proof mass adhered to the substrate after release.
-- Capillary and surface forces exceeded the restoring force of the folded springs.
-
-As a result, no meaningful acceleration measurements were obtained.
 
 ---
 
@@ -206,27 +125,19 @@ As a result, no meaningful acceleration measurements were obtained.
 | Operating voltage | **10.8 V** |
 | Predicted displacement @6.5V | 69.9 μm |
 | Measured displacement @6.5V | 38.5 μm |
-| Accelerometer resonance target | 2 kHz |
-| Accelerometer status | Fabricated but unusable due to stiction |
-
----
 
 # Technologies Used
 
-- CleWin MEMS Layout
+- CleWin 
 - MATLAB
-- Analytical MEMS Modeling
-- Beam Mechanics
-- Thermal Analysis
-- Electrostatic Modeling
-- Silicon MEMS Fabrication
+- SOI Fabrication
 - Experimental Probe Station Testing
 
 ---
 
 # Lessons Learned
 
-- Analytical MEMS models provide strong first-order performance estimates but fabrication effects significantly influence real devices.
+- Fabrication effects significantly influence performance of real devices causing descrepancies between calculated and experimental results.
 - Surface stiction remains one of the largest practical challenges in MEMS design.
 - Structural stiffness, release holes, and fabrication constraints must be considered alongside theoretical optimization.
 - MATLAB automation greatly accelerated iterative MEMS design and validation.
