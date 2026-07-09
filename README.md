@@ -1,4 +1,4 @@
-# Thermal Chevron Actuator with Lever Amplifications
+# Thermal Chevron Actuator with Lever Amplification
 
 `MATLAB`
 `CleWin`
