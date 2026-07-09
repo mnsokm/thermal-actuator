@@ -1,5 +1,7 @@
 # MEMS Design: Lever-Amplified Chevron Thermal Actuator 
 
+`MATLAB` `CleWin`
+
 ## Overview
 
 This project presents the design, analytical modeling, fabrication, and experimental validation of a lever-amplified Chevron Thermal actuator MEMS device.
@@ -92,6 +94,7 @@ The design exceeded the required **30 μm** displacement while remaining below t
 ---
 
 ## Discussion
+Despite the perforations in the lever mechanism, during experimental testing, the lever appeared to be stuck to the substrate. This may have possibly happened due to insufficient area coverage of the perforations. However, despite the apparent sticition, the lever was ultimately released from the substrate by applying mechanical force through the testing probes.
 
 Measured displacement was lower than predicted due to several non-ideal effects:
 
@@ -137,32 +140,8 @@ This allowed rapid design iteration before fabrication.
 
 # Lessons Learned
 
-- Fabrication effects significantly influence performance of real devices causing descrepancies between calculated and experimental results.
-- Surface stiction remains one of the largest practical challenges in MEMS design.
+- The fabrication significantly influences performance of real devices causing discrepancies between calculated and experimental results.
+- Stiction to the subtrate remains one of the largest practical challenges in MEMS design.
 - Structural stiffness, release holes, and fabrication constraints must be considered alongside theoretical optimization.
+- If stiction is observed, it can be carefully attempted to release the structures from the substrate by carefully applying mechanical force using probe.
 - MATLAB automation greatly accelerated iterative MEMS design and validation.
-
----
-
-## Repository Contents
-
-```
-├── report.pdf
-├── MATLAB/
-│   └── design_script.m
-├── CleWin/
-│   └── layouts
-├── images/
-│   ├── actuator.png
-│   ├── accelerometer.png
-│   └── measurements.png
-└── README.md
-```
-
----
-
-## Authors
-
-- Daan Rorije
-- Simon Timotei Tofan
-- Minseo Kim
