@@ -4,8 +4,8 @@
 ![Technology](https://img.shields.io/badge/Technology-SOI_MEMS-green)
 
 
-**Team project — University of Twente.** This README provides a general overview of the thermal actuator part of our project, covering the design choices, fabrication process and experimental findings. The report contains the design of 2 devices: thermal actuator and accelerometer. I designed the thermal actuator device. For the detailed analysis, calculations and results, see the [full project report](docs/project-report.pdf).
-=======
+**Team project — University of Twente.** This README provides a general overview of the thermal actuator part of our project, covering the design choices, fabrication process and experimental findings. The report contains the design of 2 devices: thermal actuator and accelerometer. I designed the thermal actuator device. For the detailed analysis, calculations and results, see the [full project report](docs/actuator_report.pdf).
+
 **Team project — University of Twente.** This README provides a general overview of the thermal actuator part of our project, covering the design choices, fabrication process and experimental findings. For the detailed analysis, calculations and results, see the [full project report](docs/actuator_report.pdf).
 >>>>>>> 06d5da12fcbf650f0cf7b4ed5990b2a8af36bf4c
 
