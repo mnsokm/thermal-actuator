@@ -3,7 +3,7 @@
 ![Layout](https://img.shields.io/badge/Layout-CleWin-blue)
 ![Technology](https://img.shields.io/badge/Technology-SOI_MEMS-green)
 
-**Team project — University of Twente.** This README provides a general overview of the thermal actuator part of our project, covering the design choices, fabrication process and experimental findings. For the detailed analysis, calculations and results, see the [full project report](docs/project-report.pdf).
+**Team project — University of Twente.** This README provides a general overview of the thermal actuator part of our project, covering the design choices, fabrication process and experimental findings. For the detailed analysis, calculations and results, see the [full project report](docs/actuator_report.pdf).
 
 **The goal of this project was to maximize the output displacement of a MEMS thermal actuator using an applied voltage of 15 V or less.**
 
