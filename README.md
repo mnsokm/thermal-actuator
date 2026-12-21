@@ -251,20 +251,3 @@ A shorter lever or additional support closer to its tip could improve this behav
 Design 1 reached approximately **119 µm at 10.8 V**. At this deflection, the lever was obstructed by the fixed silicon island forming the lower tether anchor. The placement of surrounding islands therefore restricted the available movement. Providing more clearance would allow future tests to explore additional travel without that contact.
 
 Separately, the report observed overheating and beam failure as the applied voltage approached **15 V** in the tested variants. Several designs nevertheless produced substantial displacement within the allowed voltage range, and Design 1 comfortably exceeded the minimum stroke requirement. Further improvements would focus on release-hole distribution, support and pivot geometry, and clearance around the moving lever.
-
-## Files, tools and credits
-
-| Location | Contents |
-|---|---|
-| `media/layout/` | CleWin layout screenshot |
-| `media/fabrication/` | Sample box and fabricated-chip photographs |
-| `media/actuator/` | Chevron and shuttle close-up |
-| `media/testing/` | Microscope and probe setup |
-| `media/variants/` | Design photographs, identification stills, full videos and animated previews |
-| [Project report](docs/project-report.pdf) | Detailed calculations and results; also includes the separate accelerometer study |
-| [SOI process document](docs/soi-process-document.pdf) | Fabrication sequence and design rules |
-| [Media index](MEDIA_INDEX.md) | Original filenames, design mapping and preview timings |
-
-**Tools and methods:** CleWin mask layout, analytical thermal and mechanical models, and microscope/probe testing. The layout screenshot is included; native mask-design files are not part of this documentation package.
-
-
